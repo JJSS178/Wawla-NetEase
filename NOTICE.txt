@@ -1,0 +1,42 @@
+Wawla 高亮显示 · 网易版 1.2.0
+Wawla for Minecraft China / NetEase, unofficial adaptation
+
+SPDX-License-Identifier: LGPL-2.1-only
+Copyright (c) 2026 JJSS178 and contributors, for the NetEase additions.
+Original Wawla (What Are We Looking At) by Darkhax and contributors.
+Credit to ProfMobius for the original Waila project.
+
+Source and editable resources for this release
+https://github.com/JJSS178/Wawla-NetEase/tree/v1.2.0
+https://github.com/JJSS178/Wawla-NetEase/archive/refs/tags/v1.2.0.zip
+
+Original project and official download
+https://github.com/Darkhax-Minecraft/WAWLA
+https://www.curseforge.com/minecraft/mc-mods/wawla-what-are-we-looking-at
+https://github.com/Darkhax-Minecraft/WAWLA/issues/145#issuecomment-864392229
+
+2026-12-31 modification notice
+This is a modified NetEase ModSDK adaptation of Wawla 2.6.275, not an
+official release by Darkhax. The original language entries were converted
+to Python tables, with translations corrected and supplemented. Settings
+and feature behavior were adapted for Bedrock. The client, server,
+inspection API, interface, sprites and integrations were written for
+this edition. Existing Minecraft and mod names belong to their owners.
+
+Jade 11.12.2 by Snownee was consulted for visual behavior and interaction.
+https://github.com/Snownee/Jade
+No Jade code, assets, language files or binaries are distributed here.
+No Minecraft, Forge, NetEase SDK or other mod package is included.
+
+This library is free software. You can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License as published by
+the Free Software Foundation, version 2.1 only. It is distributed in the
+hope that it will be useful, but WITHOUT ANY WARRANTY, including the
+implied warranties of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the accompanying LICENSE (LICENSE.txt in the packs) for the full terms.
+
+本组件由 JJSS178 维护，是以 Wawla 2.6.275 为基础的非官方网易版移植。
+2026 年 12 月 31 日修订了语言表、设置和显示逻辑，重写了网易端脚本与界面。
+采用 GNU 宽通用公共许可证 2.1 版，仅此版本。组件按现状提供，不作任何担保。
+上方提供了本版本源代码、可编辑资源、原作者和原作下载链接。
+再分发时请保留许可、署名及修改说明，并按许可提供对应源码。

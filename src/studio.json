@@ -1,0 +1,19 @@
+{
+  "Source": "import",
+  "CreateVersion": "",
+  "EditVersion": "",
+  "OldEditCount": 0,
+  "NewEditCount": 0,
+  "OldComponents": [],
+  "EditType": 0,
+  "IsMap": false,
+  "CreateNew": false,
+  "CodeEnable": true,
+  "CanPublishResourceComponent": true,
+  "GameType": 0,
+  "WorldType": 0,
+  "EditAddOnPaths": [],
+  "ResourceIds": [],
+  "EditMaterialPaths": [],
+  "ShowGuide": false
+}

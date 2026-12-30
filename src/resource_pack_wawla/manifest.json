@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Wawla 高亮显示 · 资源包",
+    "description": "Wawla 1.2.0 · Jade 风格的方块、生物、容器与机器提示",
+    "uuid": "ce703346-c524-4da5-9530-bdadc8be4437",
+    "version": [
+      1,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "38c1f1f9-0212-4e49-bd63-bdf6ac20a7c8",
+      "version": [
+        1,
+        2,
+        0
+      ],
+      "description": "Wawla 1.2.0 · Jade 风格的方块、生物、容器与机器提示"
+    }
+  ]
+}

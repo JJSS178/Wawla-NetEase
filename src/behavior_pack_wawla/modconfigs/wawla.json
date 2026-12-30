@@ -1,0 +1,25 @@
+{
+  "mods": {
+    "minecraft": "Minecraft",
+    "js": "等价交换",
+    "js_manaita": "Manaita Plus",
+    "js_manaitaplustool": "Manaita Plus Tool",
+    "yzcen": "无尽贪婪",
+    "js_lastsword": "Last Sword",
+    "fr3e": "SlashBlade",
+    "fr3e_jp": "SlashBlade JP",
+    "fr3e_sl": "SlashBlade",
+    "tzfb": "天锁斩月",
+    "chaoswither": "混沌凋零",
+    "shui": "五彩斑斓"
+  },
+  "enchantPower": {"minecraft:bookshelf": 1.0},
+  "fluids": {
+    "minecraft:water_bucket": [300, "minecraft"],
+    "minecraft:lava_bucket": [1300, "minecraft"]
+  },
+  "enchantments": {},
+  "tools": {},
+  "blocks": {},
+  "breeding": {}
+}

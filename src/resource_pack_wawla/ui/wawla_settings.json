@@ -1,0 +1,46 @@
+{
+  "namespace": "wawla_settings",
+  "percentage": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "size": [44, 14],
+    "layer": 12,
+    "controls": [
+      {
+        "number@common.text_edit_box": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "size": [32, 14],
+          "enabled": true,
+          "max_length": 3,
+          "$text_box_name": "$wawla_input",
+          "$text_box_text_color": [0.333, 1, 1],
+          "$text_edit_box_text_type": "NumberChars",
+          "$text_edit_box_enabled_binding_type": "none",
+          "$text_edit_box_content_binding_type": "none",
+          "$text_edit_box_content_binding_name": "",
+          "$text_edit_box_deselected_to_button_id": "button.deselect",
+          "$place_holder_text": "",
+          "$text_alignment": "center"
+        }
+      },
+      {
+        "unit": {
+          "type": "label",
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "size": [10, 10],
+          "text": "%",
+          "color": [0.333, 1, 1],
+          "localize": false,
+          "shadow": false
+        }
+      }
+    ]
+  },
+  "x@wawla_settings.percentage": { "$wawla_input": "#wawla_percent_x" },
+  "y@wawla_settings.percentage": { "$wawla_input": "#wawla_percent_y" },
+  "alpha@wawla_settings.percentage": { "$wawla_input": "#wawla_percent_alpha" },
+  "scale@wawla_settings.percentage": { "$wawla_input": "#wawla_percent_scale" }
+}
