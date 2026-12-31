@@ -23,7 +23,7 @@
 !/.tools/test_runtime.py
 !/.tools/test_providers.py
 !/.tools/test_options.py
-!/.tools/test_jade.py
+!/.tools/test_overlay.py
 !/.tools/test_machines.py
 **/__pycache__/
 *.py[co]

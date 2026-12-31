@@ -24,7 +24,7 @@ def inspect_press(player_id, dimension, pos, sneaking):
 
 inspector = serverApi.GetSystem('WawlaNetease', 'WawlaServer')
 if inspector:
-    inspector.RegisterJadeProvider('example:press', inspect_press)
+    inspector.RegisterWawlaProvider('example:press', inspect_press)
 ```
 
 传入 `entity=True` 注册实体。以相同标识符和目标类型传入 `None` 注销。注册返回布尔值，重复注册会替换该标识符当前的回调。没有安装 Wawla 时可以跳过注册。

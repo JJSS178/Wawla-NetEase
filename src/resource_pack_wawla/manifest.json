@@ -2,7 +2,7 @@
   "format_version": 2,
   "header": {
     "name": "Wawla 高亮显示 · 资源包",
-    "description": "Wawla 1.2.0 · Jade 风格的方块、生物、容器与机器提示",
+    "description": "Wawla 1.2.0 · 方块、生物、容器与机器信息提示",
     "uuid": "ce703346-c524-4da5-9530-bdadc8be4437",
     "version": [
       1,
@@ -24,7 +24,7 @@
         2,
         0
       ],
-      "description": "Wawla 1.2.0 · Jade 风格的方块、生物、容器与机器提示"
+      "description": "Wawla 1.2.0 · 方块、生物、容器与机器信息提示"
     }
   ]
 }

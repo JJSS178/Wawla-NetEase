@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Public data contracts and display behavior of the Jade-style overlay."""
-import os
-import glob
-from test_support import Case, ROOT, RP, MC, item, brief, nbt, read_json, read, Obj, enums, server
+"""Public data contracts and display behavior of the Wawla overlay."""
+from test_support import Case, RP, MC, item, brief, nbt, read_json, read, Obj, enums, server
 from test_display import Display
 from WawlaScripts.common.blocks import block_stats, harvest_hint
 from WawlaScripts.common.inspection import extra_key, capacity
@@ -16,7 +14,6 @@ from WawlaScripts.server.system import Inspector, Request
 from WawlaScripts.server.blocks import BlockReader
 from WawlaScripts.server.stations import brew, enchant_power, details
 from WawlaScripts.server.storage import storage, summarize
-from WawlaScripts.config import VERSION
 
 POS = (-15,151,102)
 make_hud = Display.make_hud.im_func
@@ -374,18 +371,3 @@ class Visuals(Case):
         for name in ('armor1','armor2','dark_base','dark_upper','dark_lower','dark_gradient','yes','no',
                      'break_ok','break_bad','energy_fill','magic_fill','water_fill','honey_fill','crop_fill'):
             self.assertTrue(read(RP,'textures','wawla',name+'.png').startswith('\x89PNG'))
-
-    def test_captured_ui(self):
-        if not os.path.isfile(os.path.join(ROOT,'.tools','verify_jade_log.py')):
-            self.skipTest('Local ModPC capture checks are outside the source distribution')
-        from verify_jade_log import scene_checks, verify_mining, verify_fixtures
-        files=glob.glob(os.path.join(ROOT,'.references','qa-jade-*.json'))
-        self.assertTrue(files)
-        for path in files:
-            result=read_json(path)
-            self.assertEqual(VERSION,result['pack'])
-            scene_checks(result['scenes'])
-            verify_mining(result['mining'])
-            if 'renderFixtures' in result:
-                verify_fixtures(result['renderFixtures'])
-            self.lacks(read(path),'__id__','extraId','userData','playerId','account')

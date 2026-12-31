@@ -10,7 +10,6 @@
 | --- | --- |
 | [Wawla 2.6.275](https://www.curseforge.com/minecraft/mc-mods/wawla-what-are-we-looking-at) | Darkhax 和贡献者开发的 What Are We Looking At。依据 1.12.2 版的功能与配置进行移植，转换了 8 份语言表，增补和修订了简体中文。鸣谢 Waila 原作者 ProfMobius |
 | [上游许可](https://github.com/Darkhax-Minecraft/WAWLA/blob/41623d982e938df2575d38b7b02ec323bfbf48d3/LICENSE) | 旧的 1.12.2 分支没有独立许可文件。参见 [Darkhax 对许可的公开说明](https://github.com/Darkhax-Minecraft/WAWLA/issues/145#issuecomment-864392229) 及项目补充的 LGPL 2.1 正文 |
-| [Jade 11.12.2](https://github.com/Snownee/Jade) | Snownee 的 Forge 1.20.1 模组，参考显示行为和交互。其许可为 CC BY-NC-SA 4.0，该许可不因本项目采用 LGPL 而改变。本项目未打包 Jade 程序、贴图、词表或反编译文件 |
 | Minecraft Java 1.12.2 与网易 ModPC | 方块属性、物品编号、实体食物和职业等事实映射。图标使用游戏运行时渲染器，仓库不含游戏原始资源或 SDK |
 | 网易版原生实现 | 独立编写的客户端、服务端、UI、联动逻辑和绘图脚本。其他组件通过公开 ID 和可选接口联动，无需复制它们的文件 |
 
@@ -18,13 +17,12 @@
 
 ```text
 Wawla-1.12.2-2.6.275.jar          272A3229F669BFE1BC1AF748BF8F5FE312C2EFA11F6798584F1029B899D95453
-Jade-1.20.1-Forge-11.12.2.jar    50495E551BD3914D040C14924176649584A5C815D1F1A19EB3B410E30347DC7C
 LICENSE                          20C17D8B8C48A600800DFD14F95D5CB9FF47066A9641DDEAB48DC54AEC96E331
 ```
 
 ## 取得和修改源码
 
-下载 [1.2.0 对应源码](https://github.com/JJSS178/Wawla-NetEase/archive/refs/tags/v1.2.0.zip)，或在本仓库检出 `v1.2.0`。编辑 `src/behavior_pack_wawla/WawlaScripts` 中的 Python 文件或 `src/resource_pack_wawla` 中的界面和纹理，重新用网易开发工具导入 `src`。没有编译或加密步骤。
+下载 [1.2.0 修订版对应源码](https://github.com/JJSS178/Wawla-NetEase/archive/refs/tags/v1.2.0-r1.zip)，或在本仓库检出 `v1.2.0-r1`。编辑 `src/behavior_pack_wawla/WawlaScripts` 中的 Python 文件或 `src/resource_pack_wawla` 中的界面和纹理，重新用网易开发工具导入 `src`。没有编译或加密步骤。
 
 完整的生成结果已随源码分发。以下操作仅供需要重新生成素材或数据的维护者使用。
 

@@ -7,8 +7,8 @@ Original Wawla (What Are We Looking At) by Darkhax and contributors.
 Credit to ProfMobius for the original Waila project.
 
 Source and editable resources for this release
-https://github.com/JJSS178/Wawla-NetEase/tree/v1.2.0
-https://github.com/JJSS178/Wawla-NetEase/archive/refs/tags/v1.2.0.zip
+https://github.com/JJSS178/Wawla-NetEase/tree/v1.2.0-r1
+https://github.com/JJSS178/Wawla-NetEase/archive/refs/tags/v1.2.0-r1.zip
 
 Original project and official download
 https://github.com/Darkhax-Minecraft/WAWLA
@@ -23,9 +23,6 @@ and feature behavior were adapted for Bedrock. The client, server,
 inspection API, interface, sprites and integrations were written for
 this edition. Existing Minecraft and mod names belong to their owners.
 
-Jade 11.12.2 by Snownee was consulted for visual behavior and interaction.
-https://github.com/Snownee/Jade
-No Jade code, assets, language files or binaries are distributed here.
 No Minecraft, Forge, NetEase SDK or other mod package is included.
 
 This library is free software. You can redistribute it and/or modify it

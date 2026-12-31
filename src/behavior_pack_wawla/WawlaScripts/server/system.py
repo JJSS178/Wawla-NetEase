@@ -81,9 +81,11 @@ class Inspector(Base):
     def tick(self, _=None):
         self.frame += 1
 
-    def RegisterJadeProvider(self, identifier, callback, entity=False):
+    def RegisterWawlaProvider(self, identifier, callback, entity=False):
         """A server mod registers its own read-only data source. Pass None to detach."""
         return self.providers.register(identifier, callback, entity)
+
+    RegisterJadeProvider = RegisterWawlaProvider
 
     def leave(self, args):
         self.last.pop(args['id'], None)

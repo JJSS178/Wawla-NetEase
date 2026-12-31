@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # SPDX-License-Identifier: LGPL-2.1-only
 # Wawla for NetEase, adapted 2026-12-31. See NOTICE.txt.
-"""Jade-style overlay preferences, keeping the existing Wawla settings keys."""
+"""Wawla overlay preferences and settings keys."""
 MOD = 'WawlaNetease'
 VERSION = '1.2.0'
 CLIENT = 'WawlaClient'

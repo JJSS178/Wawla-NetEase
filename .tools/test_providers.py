@@ -70,10 +70,10 @@ class Integration(Case):
         rights,reads={},[]
         i.cf=Obj(CreatePlayer=lambda p:Obj(GetPlayerAbilities=lambda:rights))
         read=lambda *args:reads.append(args) or self.example()
-        self.assertFalse(i.RegisterJadeProvider(MC+'chest',read))
-        self.assertFalse(i.RegisterJadeProvider('bad id',read))
-        self.assertFalse(i.RegisterJadeProvider(KEY,'read'))
-        self.assertTrue(i.RegisterJadeProvider(KEY,read))
+        self.assertFalse(i.RegisterWawlaProvider(MC+'chest',read))
+        self.assertFalse(i.RegisterWawlaProvider('bad id',read))
+        self.assertFalse(i.RegisterWawlaProvider(KEY,'read'))
+        self.assertTrue(i.RegisterWawlaProvider(KEY,read))
         msg={'__id__':'p','pos':ADDRESS,'universal':1}
         opt=Request(msg,False,True)
         target={'id':KEY}
@@ -85,10 +85,10 @@ class Integration(Case):
         i.add_public_view(target,1,msg,opt)
         self.assertEqual([('p',1,ADDRESS,True)],reads)
         self.assertNotIn('SECRET',repr(target))
-        self.assertTrue(i.RegisterJadeProvider(KEY,None))
+        self.assertTrue(i.RegisterWawlaProvider(KEY,None))
         i.add_public_view(target,1,msg,opt)
         self.assertEqual(1,len(reads))
-        self.assertTrue(i.RegisterJadeProvider(KEY,read,True))
+        self.assertTrue(i.RegisterWawlaProvider(KEY,read,True))
         i.add_public_view(target,1,{'entity':'-10'},opt)
         self.assertEqual(('p',1,'-10',True),reads[1])
 
